@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Tic Tac Toe",
+  "version": "1.0",
+  "description": "Play Tic Tac Toe directly from your Chrome browser!",
+  "action": {
+    "default_popup": "index.html"
+      },
+
+  "permissions": []
+}
